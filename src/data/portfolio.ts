@@ -85,7 +85,7 @@ export interface AchievementItem {
 
 export const SITE_CONFIG = {
   identity: {
-    firstName: 'SHRUT',
+    firstName: 'SHRUTI',
     lastNamePrefix: 'RO',
     lastNameScript: 'WLO',
     fullName: 'Shruti Rowlo',
