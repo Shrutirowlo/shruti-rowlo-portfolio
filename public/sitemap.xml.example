@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap template — after deploying to your live production domain:
+  1. Replace https://YOUR-DOMAIN/ with your real URL (and update lastmod if desired).
+  2. Rename this file to public/sitemap.xml (and uncomment the Sitemap line in public/robots.txt).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://YOUR-DOMAIN/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
